@@ -4,7 +4,7 @@ import StudentForm from "./StudentForm";
 import StudentList from "./StudentList";
 import './assets/css/style.css'; 
 
-const API_URL = "https://react-spring-1-39g2.onrender.com/students";
+const API_URL = "https://https://react-spring-l855.onrender.com/students";
 
 function App() {
   const [students, setStudents] = useState([]);
